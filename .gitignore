@@ -8,4 +8,4 @@ archive/data.csv
 archive/data_raw.csv
 
 # Ignore Jupyter temporary files
-.ipynb_checkpoints/
+.ipynb_checkpoints/divvy_bicycle_sharing_database.db
